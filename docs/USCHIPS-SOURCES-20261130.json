@@ -1,0 +1,327 @@
+{
+  "package_id": "uschips",
+  "edition_id": "2026-Q4.r4-sample",
+  "snapshot_payload_sha256": "5335cec95bbe856ff4dcfcb5d024bebd1de5c2359343c071b7801b03994a2a82",
+  "prepared_on": "2026-11-30",
+  "signed": false,
+  "analyst_cutoff": "2026-10-03",
+  "information_cutoff": "2026-10-31T04:34:12.239389+00:00",
+  "report": "history/uschips/2026-Q4/REPORT.md",
+  "scope": "Unsigned bibliography for the archived edition. The digest identifies the snapshot discussed here. The release signature and inventory cover the edition's own files. This bibliography supplies locators for selected policy assessments and financial inputs.",
+  "provenance_record": {
+    "repository": "beta-blockers/beta-correcting-invest-public",
+    "commit": "6babd0b792f9d41f2c0fb5588ea09b474f50c9af",
+    "path": "docs/USCHIPS-Q4-2026-EVIDENCE-20261112.md",
+    "sha256": "5b86a6b4e53e5a6300a685d1975118479e6ddd744a2ff631c69399410e638824",
+    "meaning": "Reference labels and retained-input IDs trace to the November 12 bibliography preserved in Git. That bibliography records how the r4 inputs were identified. Those IDs and publication dates do not establish when the original analyst acquired a document.",
+    "verification": "The references, accessions, dates and identifiers here were checked against the archived bibliography. Original research source objects and their checksums are unavailable in the public edition. The primary URLs are locators; this compilation did not authenticate the current remote document bytes."
+  },
+  "provenance_terms": {
+    "reported_retained_input": "The archived bibliography identifies this document by its r4 input ID. A retained web rendering, where specified, is a distinct representation of the source.",
+    "reported_company_facts_input": "The archived bibliography identifies the SEC accession of a company-facts observation. Its linked filing provides a public cross-check for that observation.",
+    "later_corroboration": "The archived bibliography added the public document as corroboration and made no claim that the original scorecard used it."
+  },
+  "sources": [
+    {
+      "reference": "A1",
+      "symbol": "FSLR",
+      "use": "policy_assessment",
+      "claim": "First Solar reported Section 45X benefits and customer eligibility restrictions. The filing describes the observed impact of H.R.1 through the reporting date.",
+      "document": "Form 10-Q, quarter ended June 30, 2026",
+      "published_on": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000170/fslr-20260630.htm",
+      "locator": "Notes 5 and 14, Government Grants and Income Taxes; MD&A government support",
+      "accession": "0001274494-26-000170",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-rem-fslr-d7-rendering",
+      "retained_representation": "web rendering"
+    },
+    {
+      "reference": "A2",
+      "symbol": "GEV",
+      "use": "policy_assessment",
+      "claim": "Wind manufacturing credits reduced 2025 equipment costs by USD 401 million.",
+      "document": "Form 10-K, year ended December 31, 2025",
+      "published_on": "2026-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+      "locator": "Note 1, Government Assistance",
+      "accession": "0001996810-26-000015",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-gev-basis-1"
+    },
+    {
+      "reference": "A3",
+      "symbol": "GEV",
+      "use": "policy_assessment",
+      "claim": "The instructions give December 31, 2027 as the cutoff for qualifying wind components produced and sold, beyond the assessment horizon.",
+      "document": "Instructions for Form 7207, revision December 2025",
+      "published_on": "2026-01-05",
+      "url": "https://www.irs.gov/pub/irs-prior/i7207--2025.pdf",
+      "locator": "Page 3, Phase out and termination",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-gev-basis-3"
+    },
+    {
+      "reference": "A4",
+      "symbol": "GEV",
+      "use": "policy_assessment",
+      "claim": "The enacted amendment to IRC 45X(b)(3)(D) independently locates the wind-component termination date.",
+      "document": "Public Law 119-21",
+      "published_on": "2025-07-04",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+      "locator": "Section 70514(b), 139 Stat. 275",
+      "provenance": "later_corroboration"
+    },
+    {
+      "reference": "A5",
+      "symbol": "GFS",
+      "use": "policy_assessment",
+      "claim": "The commercial agreement provided up to USD 1.5 billion, with a further USD 75 million in January 2025. The separate September R&D award requires its own evidence.",
+      "document": "Form 20-F, year ended December 31, 2025",
+      "published_on": "2026-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+      "locator": "Item 4, Government Regulations and direct funding",
+      "accession": "0001709048-26-000022",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-gfs-basis-1"
+    },
+    {
+      "reference": "A6",
+      "symbol": "GFS",
+      "use": "policy_assessment",
+      "claim": "GlobalFoundries continued to report its EDB loan at 1.40%, with a 2041 maturity.",
+      "document": "Unaudited interim consolidated financial statements, June 30, 2026, Exhibit 99.1 to Form 6-K",
+      "published_on": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000219/gfs-20260630_d2.htm",
+      "locator": "Note 12, Long Term Debt, 2021 SGD EDB Loan",
+      "accession": "0001709048-26-000219",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-gfs-basis-2"
+    },
+    {
+      "reference": "A7",
+      "symbol": "INTC",
+      "use": "policy_assessment",
+      "claim": "Intel reported pending litigation and dismissal motions concerning its government agreement. The filing distinguishes the motions from a court judgment.",
+      "document": "Form 10-Q, quarter ended June 27, 2026",
+      "published_on": "2026-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+      "locator": "Contingencies, litigation related to the DOC agreement, p. 24; escrowed shares, p. 14",
+      "accession": "0000050863-26-000157",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-succ-intc-23bf9b8f45c8"
+    },
+    {
+      "reference": "A8",
+      "symbol": "MCHP",
+      "use": "policy_assessment",
+      "claim": "Microchip reported investment-credit benefits and ongoing direct-grant negotiations. The credits and a finalized award have different evidentiary requirements.",
+      "document": "Form 10-Q, quarter ended December 31, 2025",
+      "published_on": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000009/mchp-20251231.htm",
+      "locator": "MD&A, Investing Activities, p. 36; Risk Factors, CHIPS Act",
+      "accession": "0000827054-26-000009",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-mchp-basis-1"
+    },
+    {
+      "reference": "A9",
+      "symbol": "MU",
+      "use": "policy_assessment",
+      "claim": "Micron reported executed direct-funding agreements and a petition challenging environmental approvals. The petition describes requested relief.",
+      "document": "Form 10-Q, fiscal quarter ended May 28, 2026",
+      "published_on": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+      "locator": "MD&A, Capital Spending; Contingencies, p. 18",
+      "accession": "0000723125-26-000015",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-mu-basis-2"
+    },
+    {
+      "reference": "A10",
+      "symbol": "MU",
+      "use": "policy_assessment",
+      "claim": "Micron reported first concrete at its New York fab. This records construction progress.",
+      "document": "Micron Accelerates U.S. Investments, Pours First Concrete at New York Fab",
+      "published_on": "2026-07-09",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/default.aspx",
+      "locator": "Opening three paragraphs",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-r4-mu-july09-issuer-rendering",
+      "retained_representation": "web rendering"
+    },
+    {
+      "reference": "A11",
+      "symbol": "NEE",
+      "use": "policy_assessment",
+      "claim": "Management expected the existing wind and solar pipeline through 2030 to qualify for credits. The statement records the company’s expectation.",
+      "document": "Form 10-Q, quarter ended June 30, 2026",
+      "published_on": "2026-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000060/nee-20260630.htm",
+      "locator": "MD&A, policy developments, p. 46",
+      "accession": "0000753308-26-000060",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-nee-basis-1"
+    },
+    {
+      "reference": "A12",
+      "symbol": "PLUG",
+      "use": "policy_assessment",
+      "claim": "The DOE guarantee supported financing for up to six plants. Plug reported a suspension in November 2025 and exposure to the loss of this source of capital.",
+      "document": "Form 10-K, year ended December 31, 2025",
+      "published_on": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm",
+      "locator": "Risk Factors, Financial and Liquidity Risks; MD&A, Government Assistance; Note 27",
+      "accession": "0001104659-26-022286",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-m4-scope-plug-annual-role-20261028"
+    },
+    {
+      "reference": "A13",
+      "symbol": "PLUG",
+      "use": "policy_assessment",
+      "claim": "Plug disclosed a missed first-advance deadline and no draws. Management expected limited near-term financial impact from termination alone.",
+      "document": "Form 10-Q, quarter ended June 30, 2026",
+      "published_on": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926093454/plug-20260630x10q.htm",
+      "locator": "Note 20, Subsequent Events; Part II items 1A and 5, pp. 51–52",
+      "accession": "0001104659-26-093454",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-m4-scope-plug-quarter-termination-credits-20261028"
+    },
+    {
+      "reference": "A14",
+      "symbol": "PLUG",
+      "use": "policy_assessment",
+      "claim": "DOE gave ten-business-day notice after the first-advance deadline. The letter identifies an exception for the FFB Program Financing Agreement. The report’s 0.5 policy-risk input expresses analyst judgment.",
+      "document": "DOE notification letter, Exhibit 10.5",
+      "published_on": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926093454/plug-20260630xex10d5.htm",
+      "locator": "DOE letter dated August 4, pp. 1–2; Loan Guarantee Agreement section 2.02(c)",
+      "accession": "0001104659-26-093454",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-m4-scope-plug-notice-20261028",
+      "retained_representation": "web rendering"
+    },
+    {
+      "reference": "A15",
+      "symbol": "TSM",
+      "use": "policy_assessment",
+      "claim": "TSMC described conditional direct funding up to USD 6.6 billion and separate loans up to USD 5 billion.",
+      "document": "Form 20-F, year ended December 31, 2025",
+      "published_on": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+      "locator": "Item 4, Our Subsidiaries and Affiliates, TSMC Arizona; related Risk Factors",
+      "accession": "0001628280-26-025362",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-tsm-basis-1"
+    },
+    {
+      "reference": "A16",
+      "symbol": "TSM",
+      "use": "policy_assessment",
+      "claim": "TSMC reported preferential government-subsidized borrowing rates and covenants. The note covers several loans.",
+      "document": "Consolidated financial statements for the six months ended June 30, 2026, Exhibit 99.1 to Form 6-K",
+      "published_on": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm",
+      "locator": "Note 18, Long-Term Bank Loans, pp. 27–28",
+      "accession": "0001046179-26-000541",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-tsm-basis-2"
+    },
+    {
+      "reference": "A17",
+      "symbol": "TXN",
+      "use": "policy_assessment",
+      "claim": "Texas Instruments disclosed USD 1,104 million of CHIPS incentive proceeds and USD 301 million of investment tax credits used to reduce tax payable in the six-month period.",
+      "document": "Form 10-Q, quarter ended June 30, 2026",
+      "published_on": "2026-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000152/txn-20260630.htm",
+      "locator": "Cash flows, supplemental information, p. 5",
+      "accession": "0000097476-26-000152",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-txn-basis-1"
+    },
+    {
+      "reference": "B1",
+      "symbol": "FSLR",
+      "use": "scorecard_input",
+      "claim": "The recorded bridge begins with FY2025 net sales of USD 5,219.376 million and property and equipment purchases of USD 869.875 million.",
+      "document": "Form 10-K, year ended December 31, 2025",
+      "published_on": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
+      "locator": "Consolidated Statements of Operations and Consolidated Statements of Cash Flows",
+      "accession": "0001274494-26-000021",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-fslr-basis-1"
+    },
+    {
+      "reference": "B2",
+      "symbol": "FSLR",
+      "use": "scorecard_input",
+      "claim": "FY2025 plus the 2026 nine-month period less the 2025 comparative yields USD 5,014.151 million trailing sales and USD 606.389 million trailing property and equipment purchases.",
+      "document": "Form 10-Q, quarter ended September 30, 2026",
+      "published_on": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm",
+      "locator": "Part I, Item 1, statements of operations, cash flows and balance sheets, pp. 3–7",
+      "accession": "0001274494-26-000212",
+      "provenance": "reported_company_facts_input"
+    },
+    {
+      "reference": "B3",
+      "symbol": "GEV",
+      "use": "scorecard_input",
+      "claim": "The annual and interim statements underlie an estimated USD 1,800 million operating income and USD 2,086 million closing capital. The resulting ROIC is sensitive to rounded restricted cash.",
+      "document": "Form 10-Q, quarter ended June 30, 2026",
+      "published_on": "2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm",
+      "locator": "Financial statements, pp. 6–8; Note 14, Borrowings; MD&A, Capital Resources and Liquidity",
+      "accession": "0001996810-26-000148",
+      "provenance": "reported_retained_input",
+      "retained_input_id": "q4-v4-gev-basis-2"
+    },
+    {
+      "reference": "B4",
+      "symbol": "TXN",
+      "use": "scorecard_input",
+      "claim": "Texas Instruments reported quarterly revenue of USD 6,055 million, assets of USD 36,839 million, stockholders’ equity of USD 19,185 million and cash of USD 4,211 million.",
+      "document": "Form 10-Q, quarter ended September 30, 2026",
+      "published_on": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+      "locator": "Part I, Item 1, Consolidated Statements of Income and Balance Sheets, pp. 2–4",
+      "accession": "0000097476-26-000169",
+      "provenance": "reported_company_facts_input"
+    }
+  ],
+  "coverage_gaps": [
+    "The policy citations support selected factual premises of the October 3 assessments. They cannot establish the absence of an adverse event across all filings, litigation or nonpublic milestones.",
+    "The financial citations cover selected inputs available by the October 31 scorecard cutoff. Later October filings cannot support the earlier policy judgments.",
+    "The underlying network and lobbying data, governance and ownership inputs, complete award aggregates, ROIC overrides and approval trail lack a complete public document-to-value mapping.",
+    "The signed snapshot's evidence list is empty. A separate author-signed publication and its source archive would be required to authenticate additional provenance."
+  ],
+  "public_cross_checks": {
+    "repository": "beta-blockers/beta_correcting_ETFs_backtests",
+    "commit": "50948d0afd2d8f0d8e8c689bcb7a6ef182d40860",
+    "scope": "These separately published extracts corroborate selected filing identities and amounts. Their coverage is limited to the fields listed.",
+    "records": [
+      {
+        "references": [
+          "A1",
+          "A13",
+          "A14"
+        ],
+        "path": "data/us_restoration/research_solar_fuel_interim.json",
+        "verified_fields": "FSLR and PLUG issuer, accession and filing date. The main filing URLs also agree for A1 and A13. A14 is a separate exhibit in the A13 filing."
+      },
+      {
+        "references": [
+          "A2",
+          "A16",
+          "B3"
+        ],
+        "path": "data/us_restoration/sources/tsm_gev/verified_facts.json",
+        "verified_fields": "GEV and TSM issuer, accession and filing date. The GEV us-gaap:OperatingIncomeLoss entries give FY2025 USD 1,388 million and H1 2026 USD 833 million, two terms in the B3 calculation."
+      }
+    ]
+  }
+}

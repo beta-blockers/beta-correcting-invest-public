@@ -383,6 +383,18 @@ title, an `https://` URL without credentials and the source's own publication
 time. The engine never fetches these URLs; the list exists so that readers and
 reviewers can check your sources.
 
+Record when you retrieved a source separately from when the issuer published
+it. For a source whose publication date is unknown, keep the URL, document
+identifier or section, supported claim, and capture time in the report. Leave
+the publication date unknown. A later filing may corroborate a figure; its
+filing date determines which research cutoff it can support.
+
+For an already published edition, add later bibliographic findings in a dated,
+unsigned companion under `docs/`. Identify the edition and its canonical
+snapshot payload SHA-256. For each entry, say whether the original research
+identified that input or a later reviewer located it, and cite the basis for any
+new date. See [the publication rules](../CONTRIBUTING.md#ground-rules).
+
 ### Exits
 
 To sell a company that readers may hold, keep its symbol in `universe` and give

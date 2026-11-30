@@ -14,6 +14,11 @@ reviewed.
 The report is covered by the edition's signed release inventory. The commands
 below verify the report and other published edition files.
 
+For sources behind individual company claims, use the
+[November 30 source index](USCHIPS-SOURCES-20261130.json). This unsigned
+companion identifies filings and sections by company and distinguishes the
+October 3 policy assessments from the October 31 scorecard inputs.
+
 **This sample is a demo edition.** The commands below read it and preview it
 offline. It was unexpired on November 12, 2026 and expires at
 `2027-01-01T05:00:00+00:00`. The accompanying account and quotes are fictional;

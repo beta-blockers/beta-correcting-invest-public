@@ -1,0 +1,1735 @@
+{
+  "package_id": "eu-clean-air",
+  "edition_id": "eu-clean-air-2026-q4-nov06-sample",
+  "snapshot_payload_sha256": "227b64b6b011977a0c56510482a1c9b6a8eef1492fd280c018d6fbc7301b408a",
+  "prepared_on": "2026-11-30",
+  "signed": false,
+  "information_cutoff": "2026-11-06T04:24:51.531890+00:00",
+  "report": "history/eu-clean-air/2026-Q4/REPORT.md",
+  "scope": "Unsigned bibliography for the November 6 EU sample. The snapshot digest identifies the archived edition. The edition’s release inventory and signatures cover its five files. The November 30 cross-references below accompany that record.",
+  "coverage": {
+    "inventory_entries": 161,
+    "dated_in_signed_payload": 41,
+    "observation_only_in_signed_report": 120,
+    "observation_only_with_new_corroboration": {
+      "registry_reported_date": 3,
+      "available_by": 3,
+      "publisher_dateline": 4
+    },
+    "observation_only_without_new_corroboration": 110
+  },
+  "field_notes": {
+    "number": "Row number in the signed report’s public-source inventory. Rows 61–64 use a common register search URL for four different registrants. Join on the row number to preserve each observation.",
+    "source_type": "Bibliographic classification added on November 30. It describes the object or service linked in the report.",
+    "retained_published_at": "Publication timestamp supplied by the frozen report and signed snapshot. Null means observation-only in the original inventory. End-of-day conventions are reproduced exactly.",
+    "captured_at": "First retained observation reported in the signed report, including for mutable registers, API responses and company pages. The report supplies the timestamp. Exact November capture bytes are unavailable in the public edition.",
+    "corroboration": "Evidence located on November 30 in the separate public backtest repository, pinned to its commit. Null means that this bibliography adds no evidence for an earlier date. These records have separate provenance from the original scorecards.",
+    "publisher_dateline": "An excerpt preserved at the cited commit identifies the same publisher URL and transcribes the release dateline. The date field uses calendar-day precision.",
+    "available_by": "A dated issuer release describes the annual report as publicly available by the stated day. Its first publication could be earlier.",
+    "registry_reported_date": "A separate, commit-pinned research record identifies the exact document URL and attributes a date to a publisher source. The date still needs direct publisher confirmation.",
+    "record_file_sha256": "Digest of the whole file at the pinned GitHub evidence link. The line fragment identifies the passage to read. A reported_document_sha256, where supplied, is the document checksum recorded by that external register.",
+    "identifiers": "Reference identifiers transcribed from the original URL or register-search label. Market and exchange-rate series intervals describe query coverage."
+  },
+  "remaining_gaps": "The 110 other observation-only entries retain an unknown publication date. Mutable register entries, market-data query ranges, document filenames, financial periods, meeting dates and project dates cannot establish the public release date of a particular version. The listed sources document the scope of the original review. Admission of a particular claim or fact requires evidence for that claim.",
+  "sources": [
+    {
+      "number": 1,
+      "title": "96e597bb58d206f85397.b-cdn.net: 2022Q4 Presentation FOR PUBLICATION.pdf",
+      "url": "https://96e597bb58d206f85397.b-cdn.net/wp-content/uploads/2023/02/2022Q4-Presentation-FOR-PUBLICATION.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:07.496534+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 2,
+      "title": "96e597bb58d206f85397.b-cdn.net: Q4 report 2022 FOR PUBLICATION.pdf",
+      "url": "https://96e597bb58d206f85397.b-cdn.net/wp-content/uploads/2023/02/Q4-report-2022-FOR-PUBLICATION.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:07.155964+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 3,
+      "title": "96e597bb58d206f85397.b-cdn.net: Q4 presentation 2024.pdf",
+      "url": "https://96e597bb58d206f85397.b-cdn.net/wp-content/uploads/2025/02/Q4-presentation-2024.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:08.813771+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 4,
+      "title": "96e597bb58d206f85397.b-cdn.net: Q4 report 2024.pdf",
+      "url": "https://96e597bb58d206f85397.b-cdn.net/wp-content/uploads/2025/02/Q4-report-2024.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:08.473772+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 5,
+      "title": "alfen.com: governance",
+      "url": "https://alfen.com/en/esg/governance",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:11:15.265692+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 6,
+      "title": "alfen.com: alfen shareholders appoint maarten roef as supervisory board member",
+      "url": "https://alfen.com/en/investor-relations/investor-relations-news/alfen-shareholders-appoint-maarten-roef-as-supervisory-board-member",
+      "source_type": "issuer_announcement",
+      "retained_published_at": "2026-04-07T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T01:27:55.411412+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 7,
+      "title": "alfen.com: waar te koop",
+      "url": "https://alfen.com/nl-be/ev-oplaadpunten/waar-te-koop",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:46:32.745974+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 8,
+      "title": "ams-osram.com: ams osram en hy report 2026",
+      "url": "https://ams-osram.com/documents/d/ams-osram/ams-osram-en-hy-report-2026",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-08-04T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:13:45.474415+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 9,
+      "title": "ams-osram.com: eng geschafts und nachhaltigkeitsbericht ams osram 2025",
+      "url": "https://ams-osram.com/documents/d/ams-osram/eng-geschafts-und-nachhaltigkeitsbericht-ams-osram-2025",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-03-20T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:31:25.383273+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 10,
+      "title": "api.live.deutsche-boerse.com: single",
+      "url": "https://api.live.deutsche-boerse.com/v1/data/quote_box/single?isin=DE000ENER6Y0&mic=XETR",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:23:11.640279+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "isin": "DE000ENER6Y0",
+        "mic": "XETR"
+      }
+    },
+    {
+      "number": 11,
+      "title": "assets.siemens-energy.com: robert kensbock cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/08d1ce91-2c2b-456f-8d76-b440005f5c48/robert-kensbock-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:09.385850+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 12,
+      "title": "assets.siemens-energy.com: 2025 11 13 Ergebnisveröffentlichung Q4 GJ25 pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/0eec20ae-2771-4154-ae0b-b394012eb20b/2025-11-13_Ergebnisver%C3%B6ffentlichung-Q4-GJ25-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:13:51.526529+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 13,
+      "title": "assets.siemens-energy.com: cornelia schau cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/14811dbd-bfd4-4507-b1c4-b440005f4e5e/cornelia-schau-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:09.896142+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 14,
+      "title": "assets.siemens-energy.com: joe kaeser cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/17b2c818-2bc9-4b66-b069-b440005f543f/joe-kaeser-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:26.540514+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 15,
+      "title": "assets.siemens-energy.com: veronika grimm cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/1b4552fc-0ee4-4246-8f70-b440005f6098/veronika-grimm-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:24.899703+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 16,
+      "title": "assets.siemens-energy.com: simone menne cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/1f70b7d7-0220-4679-b9ab-b440005f5e4e/simone-menne-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:10.385000+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 17,
+      "title": "assets.siemens-energy.com: lundmark pekka cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/26b3d021-dca4-47a1-8fc9-b4eb009e3e16/lundmark-pekka-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:25.432331+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 18,
+      "title": "assets.siemens-energy.com: jürgen kerner cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/29e78f28-14a8-41c3-bd6f-b440005f552f/j%C3%BCrgen-kerner-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:10.860428+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 19,
+      "title": "assets.siemens-energy.com: A Siemens Energy Annual Report 2025 pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/32b27e9a-af91-4915-8b51-b3af012d0d98/A-Siemens_Energy_Annual_Report_2025-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2025-12-11T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T21:54:40.163464+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 20,
+      "title": "assets.siemens-energy.com: manfred bäreis cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/3d4a81f8-fa8f-452b-ab34-b440005f5780/manfred-b%C3%A4reis-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:11.315233+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 21,
+      "title": "assets.siemens-energy.com: nadine florian cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/485468d1-4c89-4e01-b059-b440005f5aec/nadine-florian-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:11.783999+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 22,
+      "title": "assets.siemens-energy.com: geisha williams cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/534f4713-672a-4a94-bbc0-b440005f50a8/geisha-williams-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:25.925089+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 23,
+      "title": "assets.siemens-energy.com: thomas pfann cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/63f101a7-5b11-40a1-b848-b440005f5fa0/thomas-pfann-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:12.168680+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 24,
+      "title": "assets.siemens-energy.com: martin monika cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/682ec6b5-cce6-41b8-af3f-b4eb00e0d583/martin-monika-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:12.647185+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 25,
+      "title": "assets.siemens-energy.com: A Siemens Energy Annual Report 2024 pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/6974f976-432a-4ed9-ba61-b24301167dc8/A-Siemens-Energy-Annual-Report-2024-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:38:45.337609+00:00",
+      "corroboration": {
+        "kind": "registry_reported_date",
+        "date": "2024-12-12",
+        "basis": "The ENR2024 record identifies the original PDF by URL and SHA-256 and attributes its date to Siemens Energy’s investor publications list. The registry supplies the date; a separate copy of the dated issuer listing is unavailable here.",
+        "reported_document_sha256": "b4802b2310ed9b29276eeed55b99a354700feee6c47bde5d124df322f37fc4a1",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/industry/verified_facts.json#L242-L266",
+            "record_file_sha256": "3d45fb9b4da3875c90cf6df3083446de725b3e0a47c013853ec9de004839b590"
+          }
+        ]
+      }
+    },
+    {
+      "number": 26,
+      "title": "assets.siemens-energy.com: CMD Energy CFO Section pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/81ff4952-1a7c-4fc0-9d83-b03d0154735a/CMD-Energy-CFO-Section-pdf_Original%20file.pdf",
+      "source_type": "issuer_investor_material",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:09.663959+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 27,
+      "title": "assets.siemens-energy.com: 240930 CV Veronika Grimm DE pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/8d3714b6-691d-4228-8536-b234008ae8ae/240930_CV_Veronika-Grimm_DE-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:50:04.095037+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 28,
+      "title": "assets.siemens-energy.com: sigmar gabriel cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/9509c0fb-ddca-4c83-ab69-b440005f5d2e/sigmar-gabriel-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:24.286119+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 29,
+      "title": "assets.siemens-energy.com: 2023 11 21 CMD CFO final pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/9dc1bed6-8d20-4dbb-af20-b0c100779faa/2023-11-21-CMD-CFO-final-pdf_Original%20file.pdf",
+      "source_type": "issuer_investor_material",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:11.421330+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 30,
+      "title": "assets.siemens-energy.com: manuel bloemers cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/a572955d-de45-4484-aa7e-b440005f5886/manuel-bloemers-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:12.901786+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 31,
+      "title": "assets.siemens-energy.com: 2022 11 16 Siemens Energy Q4 Earnings Release including Guidance pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/b0239714-af5f-4a34-82ab-b03b007d983a/2022-11-16-Siemens-Energy-Q4-Earnings-Release-including-Guidance-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:23.629411+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 32,
+      "title": "assets.siemens-energy.com: laurence mulliez cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/b2e4f51f-04ad-41c7-bc37-b440005f5652/laurence-mulliez-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:13.290146+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 33,
+      "title": "assets.siemens-energy.com: hubert lienhard cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/b33e4684-ca75-4d64-aeaf-b440005f52fa/hubert-lienhard-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:27.155858+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 34,
+      "title": "Siemens Energy earnings release Q3 FY2026",
+      "url": "https://assets.siemens-energy.com/dam/d0147174-31a9-4a78-b062-b49d00428fc4/earnings-release-q3-fy2026-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-08-05T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05",
+      "corroboration": null
+    },
+    {
+      "number": 35,
+      "title": "assets.siemens-energy.com: Press release New Facility pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/d28307ed-0fbf-4f46-a8ba-b2f300dc66c8/Press-release_New-Facility-pdf_Original%20file.pdf",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:07:25.202131+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 36,
+      "title": "assets.siemens-energy.com: feiyu xu cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/dc66342a-6ec3-451e-a9a0-b440005f4f7f/feiyu-xu-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:13.654224+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 37,
+      "title": "assets.siemens-energy.com: anja dotzenrath cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/ddb8bdd6-2b0f-4a50-b879-b43c00df5f3e/anja-dotzenrath-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:27.642371+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 38,
+      "title": "assets.siemens-energy.com: Andrea Fehrmann CV EN pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/de1cc9b2-42e6-416a-ab33-b43c00d288a2/Andrea-Fehrmann-CV-EN-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:13.914756+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 39,
+      "title": "assets.siemens-energy.com: 2023 11 15 Earnings Release Q4 FY23 EN pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/e0872591-2bff-46a9-833f-b0ba015a476c/2023-11-15-Earnings-Release-Q4-FY23-EN-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:24.383296+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 40,
+      "title": "assets.siemens-energy.com: Earnings Release Q4 EN final pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/ed099e7a-c429-46b9-8e57-b2260127e834/Earnings-Release-Q4_EN_final-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:25.931050+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 41,
+      "title": "assets.siemens-energy.com: günter augustat cv en pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/f7d0169e-757e-40fe-ac9e-b440005f51d1/g%C3%BCnter-augustat-cv-en-pdf_Original%20file.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:40:14.212583+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 42,
+      "title": "assets.siemens-energy.com: SE Q4FY21 Earnings Release Including FY22 Guidance pdf Original file.pdf",
+      "url": "https://assets.siemens-energy.com/dam/fe7059df-0726-4b0f-9c5f-b03b008e5bef/SE-Q4FY21-Earnings-Release-Including-FY22-Guidance-pdf_Original%20file.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:22.539862+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 43,
+      "title": "attachment.news.eu.nasdaq.com: a298b20fa9d0d5ef61b24572e20edc56b",
+      "url": "https://attachment.news.eu.nasdaq.com/a298b20fa9d0d5ef61b24572e20edc56b",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-08-12T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T21:38:45.337609+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 44,
+      "title": "bur.regione.veneto.it: DettaglioDecreto.aspx",
+      "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDecreto.aspx?id=587661",
+      "source_type": "authority_publication",
+      "retained_published_at": "2026-07-30T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:46:42.471211+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 45,
+      "title": "cdn.orsted.com: orsted interim financial report q3 2026.pdf",
+      "url": "https://cdn.orsted.com/-/media/q32026/orsted-interim-financial-report-q3-2026.pdf?hash=BF8F727EC2E6ECAB7946480D89175E26&rev=2d35d305456e45b1b9a421c86bf40a95",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-11-05T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T21:38:45.337609+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 46,
+      "title": "cinea.ec.europa.eu: hippow testing tomorrows wind technology today en",
+      "url": "https://cinea.ec.europa.eu/featured-projects/hippow-testing-tomorrows-wind-technology-today_en",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T04:01:02.790720+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 47,
+      "title": "cinea.ec.europa.eu: nemo building europes next generation offshore wind turbines en",
+      "url": "https://cinea.ec.europa.eu/featured-projects/nemo-building-europes-next-generation-offshore-wind-turbines_en",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:58.003755+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 48,
+      "title": "Innovation Fund signed/terminated project register — fresh register observation",
+      "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/innovation-fund-projects_en",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:28:50.608820+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 49,
+      "title": "cordis.europa.eu: 101192657",
+      "url": "https://cordis.europa.eu/project/id/101192657",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:28:50.768658+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "cordis_project_id": "101192657"
+      }
+    },
+    {
+      "number": 50,
+      "title": "cordis.europa.eu: en",
+      "url": "https://cordis.europa.eu/project/id/101192657/en?format=json",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:18:55.854814+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "cordis_project_id": "101192657"
+      }
+    },
+    {
+      "number": 51,
+      "title": "data-api.ecb.europa.eu: D.USD+DKK+NOK+CHF.EUR.SP00.A",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+DKK+NOK+CHF.EUR.SP00.A?startPeriod=2024-12-01&endPeriod=2026-11-05&format=csvdata",
+      "source_type": "central_bank_exchange_rates",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:47:06.777158+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "ecb_dataflow": "EXR",
+        "sdmx_series_key": "D.USD+DKK+NOK+CHF.EUR.SP00.A",
+        "query_start": "2024-12-01",
+        "query_end": "2026-11-05"
+      }
+    },
+    {
+      "number": 52,
+      "title": "data-api.ecb.europa.eu: D.USD+DKK+NOK.EUR.SP00.A",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+DKK+NOK.EUR.SP00.A?startPeriod=2026-06-30&endPeriod=2026-09-30&format=csvdata",
+      "source_type": "central_bank_exchange_rates",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:38:45.337609+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "ecb_dataflow": "EXR",
+        "sdmx_series_key": "D.USD+DKK+NOK.EUR.SP00.A",
+        "query_start": "2026-06-30",
+        "query_end": "2026-09-30"
+      }
+    },
+    {
+      "number": 53,
+      "title": "data-api.ecb.europa.eu: D.USD.EUR.SP00.A",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-12-31&format=csvdata",
+      "source_type": "central_bank_exchange_rates",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:27:30.579252+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "ecb_dataflow": "EXR",
+        "sdmx_series_key": "D.USD.EUR.SP00.A",
+        "query_start": "2024-01-01",
+        "query_end": "2024-12-31"
+      }
+    },
+    {
+      "number": 54,
+      "title": "TANGO project 101051356 factsheet",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101051356.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T02:30:56.500235+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101051356"
+      }
+    },
+    {
+      "number": 55,
+      "title": "ec.europa.eu: 101132817.pdf",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101132817.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:18.030322+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101132817"
+      }
+    },
+    {
+      "number": 56,
+      "title": "ec.europa.eu: 101191066.pdf",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101191066.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:28:51.657774+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101191066"
+      }
+    },
+    {
+      "number": 57,
+      "title": "ec.europa.eu: 101191079.pdf",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101191079.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:28:52.948163+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101191079"
+      }
+    },
+    {
+      "number": 58,
+      "title": "ec.europa.eu: 101191245.pdf",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101191245.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:28:51.464581+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101191245"
+      }
+    },
+    {
+      "number": 59,
+      "title": "ec.europa.eu: 101251070.pdf",
+      "url": "https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101251070.pdf",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:16.674878+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "innovation_fund_project_id": "101251070"
+      }
+    },
+    {
+      "number": 60,
+      "title": "ec.europa.eu: 2025 FTS dataset en.csv",
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/download/2025_FTS_dataset_en.csv",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:27:33.824421+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 61,
+      "title": "EU Transparency Register: search Alfen",
+      "url": "https://transparency-register.europa.eu/search-register-or-update/search-register_en",
+      "source_type": "transparency_register_search",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:46.892415+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "registrant_search": "Alfen"
+      }
+    },
+    {
+      "number": 62,
+      "title": "EU Transparency Register: search Nel Hydrogen",
+      "url": "https://transparency-register.europa.eu/search-register-or-update/search-register_en",
+      "source_type": "transparency_register_search",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:20:35.451602+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "registrant_search": "Nel Hydrogen"
+      }
+    },
+    {
+      "number": 63,
+      "title": "EU Transparency Register: search ENEL SpA",
+      "url": "https://transparency-register.europa.eu/search-register-or-update/search-register_en",
+      "source_type": "transparency_register_search",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:45:58.736142+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "registrant_search": "ENEL SpA"
+      }
+    },
+    {
+      "number": 64,
+      "title": "EU Transparency Register: search Siemens Energy AG",
+      "url": "https://transparency-register.europa.eu/search-register-or-update/search-register_en",
+      "source_type": "transparency_register_search",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:20:34.794299+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "registrant_search": "Siemens Energy AG"
+      }
+    },
+    {
+      "number": 65,
+      "title": "echanges.dila.gouv.fr: FCECO083540 20261023.pdf",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/10/FCECO083540_20261023.pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": "2026-10-23T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:16:28.934319+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 66,
+      "title": "edf.fr.digital-report.net: 6184",
+      "url": "https://edf.fr.digital-report.net/en/report/6184",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:40:42.790352+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 67,
+      "title": "eu-assets.contentstack.com: Alfen 2022 Annual Report.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt0513fb8100e437ac/678a67110b6b4925edeaa5ed/Alfen_2022_Annual_Report.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:31.992276+00:00",
+      "corroboration": {
+        "kind": "available_by",
+        "date": "2023-02-15",
+        "basis": "Published on 15 February 2023, 7:00 CET; the issuer says its annual report for FY 2022 is available on its investor relations website.",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2022_publication_evidence.txt#L1-L16",
+            "record_file_sha256": "64d7553ccf016bb826d60d09a91045c024d2ae3700dd3c9e05faaf03caf4a6ec"
+          },
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/research_energy.json#L64-L87",
+            "record_file_sha256": "0d55fc78c21db9a639d2f266ea5a292b2302d0086aca36ea4fe4baa89074d5f2"
+          }
+        ]
+      }
+    },
+    {
+      "number": 68,
+      "title": "eu-assets.contentstack.com: Alfen 2024 FY trading update   Press Release.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt099ec3ca20a4c36c/67b5b64eb3ac03b2224170ae/Alfen_2024_FY_trading_update_-_Press_Release.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:08.776243+00:00",
+      "corroboration": {
+        "kind": "publisher_dateline",
+        "date": "2025-02-12",
+        "basis": "Published on 12 February, 19:00 CEST. The financial calendar in the same release gives 12 February 2025 for FY 2024 results.",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2024_publication_evidence.txt#L1-L23",
+            "record_file_sha256": "81d2225998b9e35c80745fb975fdeb9695de472a6af0ac771b75b7b4ac031b09"
+          }
+        ]
+      }
+    },
+    {
+      "number": 69,
+      "title": "eu-assets.contentstack.com: Alfen 2025 FY trading update   Press Release.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt14cf238e5589d189/698b7985c3f503465ab36845/Alfen_2025_FY_trading_update_-_Press_Release.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:09.705316+00:00",
+      "corroboration": {
+        "kind": "publisher_dateline",
+        "date": "2026-02-10",
+        "basis": "Published on 10 February 2026, 19:00 CET",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2025_publication_evidence.txt#L1-L4",
+            "record_file_sha256": "a3bdb84a8c455a55ba53abb383608af46a013e0cb5b3ae014995fc91b5d9f0fa"
+          }
+        ]
+      }
+    },
+    {
+      "number": 70,
+      "title": "Alfen semi-annual report 2026",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt294b839d49cfef29/6a848064257aaf412751cdca/Alfen_2026_Semi-Annual_Report.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-08-18T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05",
+      "corroboration": null
+    },
+    {
+      "number": 71,
+      "title": "eu-assets.contentstack.com: Agenda and explanatory notes.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt4ce9580a8d75e43b/699da23e6c7701000809e0f9/Agenda_and_explanatory_notes.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:52:35.636133+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 72,
+      "title": "eu-assets.contentstack.com: Alfen 2023 FY trading update   Press Release.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt4da3dfd2313da6ca/678a673ba0c96022828f23fd/Alfen_2023_FY_trading_update_-_Press_Release.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:07.844958+00:00",
+      "corroboration": {
+        "kind": "publisher_dateline",
+        "date": "2024-02-13",
+        "basis": "Published on 13 February 2024, 20:00 CET",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2023_publication_evidence.txt#L1-L4",
+            "record_file_sha256": "95c6db133e2bb2b8437b3e25594840152b800cc276c92f87b2e7b2909ff5ecdd"
+          }
+        ]
+      }
+    },
+    {
+      "number": 73,
+      "title": "eu-assets.contentstack.com: Alfen Annual Report 2025.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt5a730a1862105091/698b732ef7607f82a821efe0/Alfen_Annual_Report_2025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-02-10T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T21:28:50.768658+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 74,
+      "title": "eu-assets.contentstack.com: Alfen 2023 Annual Report.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt7101c6631a26e0fb/678a67377ec96e23ad3d4e71/Alfen_2023_Annual_Report.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:31.098648+00:00",
+      "corroboration": {
+        "kind": "available_by",
+        "date": "2024-02-13",
+        "basis": "Published on 13 February 2024, 20:00 CET; the issuer says its annual report for FY 2023 is available on its investor relations website.",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2023_publication_evidence.txt#L1-L16",
+            "record_file_sha256": "95c6db133e2bb2b8437b3e25594840152b800cc276c92f87b2e7b2909ff5ecdd"
+          },
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/research_energy.json#L91-L114",
+            "record_file_sha256": "0d55fc78c21db9a639d2f266ea5a292b2302d0086aca36ea4fe4baa89074d5f2"
+          }
+        ]
+      }
+    },
+    {
+      "number": 75,
+      "title": "eu-assets.contentstack.com: Alfen 2026 Q3 trading update   Press Release.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt7dbff7a30080a12b/6aea450312acd3341f711c8f/Alfen_2026_Q3_trading_update_-_Press_Release.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-11-04T06:00:00+00:00",
+      "captured_at": "2026-11-05T23:15:55.834118+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 76,
+      "title": "eu-assets.contentstack.com: Alfen 2022 FY trading update   Press Release.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt803564604c51abcc/678a671734e7155831ec842c/Alfen_2022_FY_trading_update_-_Press_Release.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:26:06.926219+00:00",
+      "corroboration": {
+        "kind": "publisher_dateline",
+        "date": "2023-02-15",
+        "basis": "Published on 15 February 2023, 7:00 CET",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2022_publication_evidence.txt#L1-L4",
+            "record_file_sha256": "64d7553ccf016bb826d60d09a91045c024d2ae3700dd3c9e05faaf03caf4a6ec"
+          }
+        ]
+      }
+    },
+    {
+      "number": 77,
+      "title": "eu-assets.contentstack.com: Alfen 2026 AGM Minutes.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt82e6f090bc8e5d0e/6a452fc13331fe36ec601d0b/Alfen_2026_AGM_Minutes.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:24.902187+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 78,
+      "title": "eu-assets.contentstack.com: Alfen 2021 Annual Report.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/blt847b2ad47d960088/678a66fe5732c59a9b9b0d7a/Alfen_2021_Annual_Report.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:32.339190+00:00",
+      "corroboration": {
+        "kind": "available_by",
+        "date": "2022-02-16",
+        "basis": "Published on 16 February 2022, 7:00 CET; the issuer says its annual report for FY 2021 is available on its investor relations website.",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/sources/energy/ALFEN_2021_publication_evidence.txt#L1-L16",
+            "record_file_sha256": "c0ad8de3f340fd155aae8485c95341ee0ae8573bf52bd7822f2d5345189f6bdc"
+          },
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/eu_restoration/research_energy.json#L37-L60",
+            "record_file_sha256": "0d55fc78c21db9a639d2f266ea5a292b2302d0086aca36ea4fe4baa89074d5f2"
+          }
+        ]
+      }
+    },
+    {
+      "number": 79,
+      "title": "eu-assets.contentstack.com: Alfen 2026 AGM Voting Result.pdf",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt08d332658a89f766/bltda2c460bd74dbae4/69d63fc346476491919c5674/Alfen_2026_AGM_Voting_Result.pdf",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:25.078519+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 80,
+      "title": "eur-lex.europa.eu: pdf",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj/eng/pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:49.711082+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "eli_path": "/eli/dir/2019/944/oj/eng"
+      }
+    },
+    {
+      "number": 81,
+      "title": "filings.xbrl.org: Safran 2025 12 31 1 FR.xhtml",
+      "url": "https://filings.xbrl.org/969500UIC89GT3UL7L24/2025-12-31/ESEF/FR/0/Safran-2025-12-31-1-FR/reports/Safran-2025-12-31-1-FR.xhtml",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-03-31T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:26:32.975976+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 82,
+      "title": "hornseaproject3.co.uk: first uk blades produced for orsteds hornsea 3 offshore wind farm",
+      "url": "https://hornseaproject3.co.uk/news/2026/08/first-uk-blades-produced-for-orsteds-hornsea-3-offshore-wind-farm",
+      "source_type": "issuer_announcement",
+      "retained_published_at": "2026-09-02T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:16:55.431213+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 83,
+      "title": "live.euronext.com: NL0012817175 XAMS",
+      "url": "https://live.euronext.com/en/ajax/AwlHistoricalPrice/getFullDownloadAjax/NL0012817175-XAMS?format=csv&decimal_separator=.&date_form=d/m/Y&op=&adjusted=&base100=&startdate=2026-10-27&enddate=2026-11-05",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T00:05:45.399283+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "isin": "NL0012817175",
+        "mic": "XAMS",
+        "query_start": "2026-10-27",
+        "query_end": "2026-11-05"
+      }
+    },
+    {
+      "number": 84,
+      "title": "live.euronext.com: NO0010081235 XOSL",
+      "url": "https://live.euronext.com/en/ajax/AwlHistoricalPrice/getFullDownloadAjax/NO0010081235-XOSL?format=csv&decimal_separator=.&date_form=d/m/Y&op=&adjusted=&base100=&startdate=2026-10-27&enddate=2026-11-05",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T00:05:45.808785+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "isin": "NO0010081235",
+        "mic": "XOSL",
+        "query_start": "2026-10-27",
+        "query_end": "2026-11-05"
+      }
+    },
+    {
+      "number": 85,
+      "title": "mb.cision.com: 3986683.pdf",
+      "url": "https://mb.cision.com/Main/115/4321888/3986683.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-03-17T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:15:51.145965+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 86,
+      "title": "mb.cision.com: 4030875.pdf",
+      "url": "https://mb.cision.com/Main/115/4333244/4030875.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-04-10T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:15:52.106727+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 87,
+      "title": "Nel ASA Q3 2026 report",
+      "url": "https://mb.cision.com/Public/115/4408710/8116e8027381f514.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-10-15T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05",
+      "corroboration": null
+    },
+    {
+      "number": 88,
+      "title": "mediaassets.airbus.com: pm 38 919 919350 ko9v34j5cg.pdf",
+      "url": "https://mediaassets.airbus.com/pm_38_919_919350-ko9v34j5cg.pdf?fileName=airbus-report-of-the-board-of-directors-2025.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-02-18T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:24:33.240143+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 89,
+      "title": "mediaassets.airbus.com: pm 38 942 942888 eyfb5ynik9.pdf",
+      "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-10-28T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:13:23.052708+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 90,
+      "title": "mobile-api.live.deutsche-boerse.com: price history",
+      "url": "https://mobile-api.live.deutsche-boerse.com/v1/data/price_history?limit=50&offset=0&isin=DE000ENER6Y0&mic=XETR&minDate=2026-10-01&maxDate=2026-11-06",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:23:11.219166+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "isin": "DE000ENER6Y0",
+        "mic": "XETR",
+        "query_start": "2026-10-01",
+        "query_end": "2026-11-06"
+      }
+    },
+    {
+      "number": 91,
+      "title": "mst.dk: 20260320 avedoerevaerket revurdering inkl bilag.pdf",
+      "url": "https://mst.dk/media/th5gtkct/20260320-avedoerevaerket-revurdering-inkl-bilag.pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": "2026-03-20T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:54:43.812416+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 92,
+      "title": "nelhydrogen.com: public disclosure",
+      "url": "https://nelhydrogen.com/articles/in-depth/inside-heroya-nels-first-pressurized-alkaline-production-line-takes-shape/",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:58.132088+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 93,
+      "title": "nelhydrogen.com: public disclosure",
+      "url": "https://nelhydrogen.com/governance/",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:14:06.175524+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 94,
+      "title": "nelhydrogen.com: public disclosure",
+      "url": "https://nelhydrogen.com/press-release/nel-asa-morten-holum-appointed-new-chief-executive-officer/",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T21:38:45.337609+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 95,
+      "title": "nelhydrogen.com: public disclosure",
+      "url": "https://nelhydrogen.com/press-release/nel-asa-strengthens-its-industry-leadership-as-the-final-investment-decision-has-been-taken-to-industrialize-the-next-generation-pressurized-alkaline-platform/",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:50.259012+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 96,
+      "title": "nelhydrogen.com: Annual Report 2025.pdf",
+      "url": "https://nelhydrogen.com/wp-content/uploads/2026/02/Annual-Report-2025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-02-26T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T21:07:21.848048+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 97,
+      "title": "orsted.com: 539821393331125",
+      "url": "https://orsted.com/en/media/news/2021/04/539821393331125",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2021-04-07T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T01:38:04.936890+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 98,
+      "title": "publications.jrc.ec.europa.eu: JRC139320 01.pdf",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC139320/JRC139320_01.pdf",
+      "source_type": "research_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T04:01:03.294760+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "jrc_id": "JRC139320"
+      }
+    },
+    {
+      "number": 99,
+      "title": "publications.jrc.ec.europa.eu: JRC139320",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC139320",
+      "source_type": "research_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T04:00:59.710176+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "jrc_id": "JRC139320"
+      }
+    },
+    {
+      "number": 100,
+      "title": "recht.nrw.de: public disclosure",
+      "url": "https://recht.nrw.de/mblnrw/2021-s324/",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:47:48.819156+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 101,
+      "title": "recht.nrw.de: public disclosure",
+      "url": "https://recht.nrw.de/mblnrw/2025-s59-4/",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:47:49.346575+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 102,
+      "title": "recht.nrw.de: 457 vgv 2006 30.pdf",
+      "url": "https://recht.nrw.de/system/files/VB_PDF/457-vgv_2006_30.pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:47:50.833365+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 103,
+      "title": "ted.europa.eu: xml",
+      "url": "https://ted.europa.eu/fr/notice/103110-2026/xml",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": "2026-02-12T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:57:33.976613+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "ted_notice": "103110-2026"
+      }
+    },
+    {
+      "number": 104,
+      "title": "via.ritzau.dk: Annual Report 2025.pdf",
+      "url": "https://via.ritzau.dk/ir-files/13560592/14785310/17166/Annual%20Report%202025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-02-06T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:12:38.819342+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 105,
+      "title": "www.alfen.com: alfen awarded with multi year framework agreement to supply substations to liander",
+      "url": "https://www.alfen.com/en-nl/news/alfen-awarded-with-multi-year-framework-agreement-to-supply-substations-to-liander",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:39:59.596706+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 106,
+      "title": "www.arera.it: 58 26",
+      "url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/58-26",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:47.218297+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 107,
+      "title": "www.borsaitaliana.it: dati completi.html",
+      "url": "https://www.borsaitaliana.it/borsa/azioni/dati-completi.html?isin=IT0003128367&lang=en",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:49:32.924997+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "isin": "IT0003128367"
+      }
+    },
+    {
+      "number": 108,
+      "title": "www.cashmarket.deutsche-boerse.com: Introduction of the Extended Xetra Retail Service early and late trading Planned changes to the trading process valid from 1 December 2025 4793480",
+      "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/circulars-newsletters/deutsche-boerse-circulars/Introduction-of-the-Extended-Xetra-Retail-Service-early-and-late-trading-Planned-changes-to-the-trading-process-valid-from-1-December-2025-4793480",
+      "source_type": "exchange_market_data_or_notice",
+      "retained_published_at": "2025-11-12T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T01:23:34.801212+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 109,
+      "title": "www.consultazioniburl.servizirl.it: 01310.pdf",
+      "url": "https://www.consultazioniburl.servizirl.it/pdf/1999/01310.pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:47:53.412628+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 110,
+      "title": "www.edf.fr: 2026 half year results",
+      "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/2026-half-year-results",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-07-31T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:57:37.229418+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 111,
+      "title": "EIB project 20220497, project and promoter names",
+      "url": "https://www.eib.org/en/projects/all/20220497",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:22:51.088318+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "eib_project_id": "20220497"
+      }
+    },
+    {
+      "number": 112,
+      "title": "EIB project 20220497, statuses of four signed tranches",
+      "url": "https://www.eib.org/provider-eib-plr/app/loans/item/20220497?language=EN&defaultLanguage=EN",
+      "source_type": "public_funding_or_procurement_record",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T01:25:26.258186+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "eib_project_id": "20220497"
+      }
+    },
+    {
+      "number": 113,
+      "title": "www.emarketstorage.it: 20260513 183999.pdf",
+      "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-05/20260513_183999.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": "2026-05-13T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:27:54.040365+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 114,
+      "title": "www.emarketstorage.it: 20260609 185551.pdf",
+      "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-06/20260609_185551.pdf",
+      "source_type": "published_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:58.447118+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 115,
+      "title": "www.enbridge.com: Courseulles Calvados Offshore Wind Project",
+      "url": "https://www.enbridge.com/Projects-and-Infrastructure/Projects/Courseulles-Calvados-Offshore-Wind-Project",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:46:43.117522+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 116,
+      "title": "www.endesa.fr: qui sommes nous",
+      "url": "https://www.endesa.fr/qui-sommes-nous",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:57:35.243852+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 117,
+      "title": "www.enedis.fr: quelle est la difference entre edf et enedis",
+      "url": "https://www.enedis.fr/faq/enedis/quelle-est-la-difference-entre-edf-et-enedis",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:54:45.462692+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 118,
+      "title": "www.enedis.fr: liste des fournisseurs delectricite",
+      "url": "https://www.enedis.fr/liste-des-fournisseurs-delectricite",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:46:38.027304+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 119,
+      "title": "www.enedis.fr: marche electricite facturation",
+      "url": "https://www.enedis.fr/marche-electricite-facturation",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:46:39.399182+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 120,
+      "title": "www.enedis.fr: enedis contribue la souverainete industrielle avec pres de 27 milliards deuros",
+      "url": "https://www.enedis.fr/presse/enedis-contribue-la-souverainete-industrielle-avec-pres-de-27-milliards-deuros",
+      "source_type": "issuer_announcement",
+      "retained_published_at": "2026-03-17T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:46:36.686899+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 121,
+      "title": "www.enel.com: integrated annual report 2025.pdf",
+      "url": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/integrated-annual-report_2025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:15:11.628004+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 122,
+      "title": "Enel half-year financial report at June 30 2026",
+      "url": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2026/interim/en/half-year-financial-report_30June2026.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-08-06T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05",
+      "corroboration": null
+    },
+    {
+      "number": 123,
+      "title": "www.enel.com: Enel Strategic Plan 2023 2025.pdf",
+      "url": "https://www.enel.com/content/dam/enel-common/press/en/2022-november/Enel%20Strategic%20Plan%202023%202025.pdf",
+      "source_type": "issuer_investor_material",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:44:12.179788+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 124,
+      "title": "www.enel.com: Enel FY Results 2023.pdf",
+      "url": "https://www.enel.com/content/dam/enel-common/press/en/2024-march/Enel%20FY%20Results%202023.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:44:12.821180+00:00",
+      "corroboration": {
+        "kind": "registry_reported_date",
+        "date": "2024-03-21",
+        "basis": "The separate research register attributes the date to this exact issuer release. Its financial excerpt records a September 16, 2026 capture from the same URL. The excerpt contains financial rows but omits the publisher’s dateline.",
+        "other_record_capture_on": "2026-09-16",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/actual_dates/financial_excerpts.json#L2208-L2215",
+            "record_file_sha256": "dec7465bdbe366f49ac9973f84f185b3744a01133fc9effd6bef4fb1bfe528ad"
+          },
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/primary/supp_more_1.txt#L1-L5",
+            "record_file_sha256": "dbcc469ae81add35c03a1da2b329420577d4bbceb250641dd8334dd7dad04ce5"
+          }
+        ]
+      }
+    },
+    {
+      "number": 125,
+      "title": "www.enel.com: Enel 2026 2028 Strategic Plan.pdf",
+      "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+      "source_type": "issuer_investor_material",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:44:14.176780+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 126,
+      "title": "www.enel.com: Enel results FY2025.pdf",
+      "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-march/Enel%20results%20FY2025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:44:13.535292+00:00",
+      "corroboration": {
+        "kind": "registry_reported_date",
+        "date": "2026-03-19",
+        "basis": "The separate research register attributes the date to this exact issuer release. Its financial excerpt records a September 16, 2026 capture from the same URL. The excerpt contains financial rows but omits the publisher’s dateline.",
+        "other_record_capture_on": "2026-09-16",
+        "evidence": [
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/actual_dates/financial_excerpts.json#L2228-L2235",
+            "record_file_sha256": "dec7465bdbe366f49ac9973f84f185b3744a01133fc9effd6bef4fb1bfe528ad"
+          },
+          {
+            "url": "https://github.com/beta-blockers/beta_correcting_ETFs_backtests/blob/50948d0afd2d8f0d8e8c689bcb7a6ef182d40860/data/primary/supp_more_3.txt#L1-L5",
+            "record_file_sha256": "961ddb8c20d2a2ae78bb9f14b91003336e88b242ce209ce2722c75c556a0213c"
+          }
+        ]
+      }
+    },
+    {
+      "number": 127,
+      "title": "www.enel.com: Enel Quarterly Bulletin 9M 2026 EN.pdf",
+      "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-october/Enel-Quarterly-Bulletin-9M-2026_EN.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-10-30T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T03:54:46.165679+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 128,
+      "title": "www.enel.com: alessandra stabilini",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/alessandra-stabilini",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:17.671204+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 129,
+      "title": "www.enel.com: alessandro monteduro",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/alessandro-monteduro",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:17.949829+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 130,
+      "title": "www.enel.com: dario frigerio",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/dario-frigerio",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:17.949693+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 131,
+      "title": "www.enel.com: federica seganti",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/federica-seganti",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:17.599458+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 132,
+      "title": "www.enel.com: flavio cattaneo",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/flavio-cattaneo",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:18.183628+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 133,
+      "title": "www.enel.com: johanna arbib",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/johanna-arbib",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:18.264090+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 134,
+      "title": "www.enel.com: mario corsi",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/mario-corsi",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:18.140412+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 135,
+      "title": "www.enel.com: paolo scaroni",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/paolo-scaroni",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:17.921959+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 136,
+      "title": "www.enel.com: tiziana de luca",
+      "url": "https://www.enel.com/investors/governance/board-of-directors/tiziana-de-luca",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:22:18.002145+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 137,
+      "title": "www.enel.com: recommendations",
+      "url": "https://www.enel.com/investors/investing/recommendations",
+      "source_type": "issuer_investor_material",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:20:39.815911+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 138,
+      "title": "www.enel.com: 3sun gigafactory",
+      "url": "https://www.enel.com/it/azienda/3sun-gigafactory",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:57.569800+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 139,
+      "title": "www.enelgreenpower.com: enel green power firma accordo finanziamento agevolato con unione europea gigafactory pannelli solari sicilia.pdf",
+      "url": "https://www.enelgreenpower.com/content/dam/enel-egp/documenti/comunicati-stampa/ita/enel-green-power-firma-accordo-finanziamento-agevolato-con-unione-europea-gigafactory-pannelli-solari-sicilia.pdf",
+      "source_type": "issuer_announcement",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:57.078000+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 140,
+      "title": "www.flaeicisl.org: 3sun il valore della contrattazione",
+      "url": "https://www.flaeicisl.org/circolari/3sun-il-valore-della-contrattazione",
+      "source_type": "published_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:52.030495+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 141,
+      "title": "www.ft.dk: 3125353.pdf",
+      "url": "https://www.ft.dk/samling/20251/almdel/eru/spm/8/svar/2196410/3125353.pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T04:02:05.931138+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 142,
+      "title": "www.gazzettaufficiale.it: pdf",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2010/10/01/230/sg/pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:48:02.272318+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "eli_path": "/eli/gu/2010/10/01/230/sg"
+      }
+    },
+    {
+      "number": 143,
+      "title": "www.gazzettaufficiale.it: pdf",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2014/08/27/198/sg/pdf",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:47:57.826253+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "eli_path": "/eli/gu/2014/08/27/198/sg"
+      }
+    },
+    {
+      "number": 144,
+      "title": "www.gov.br: mercado livre de energia entenda como funciona a migracao e as regras para contratacao de energia",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/julho-26/mercado-livre-de-energia-entenda-como-funciona-a-migracao-e-as-regras-para-contratacao-de-energia",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:48.743050+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 145,
+      "title": "www.infineon.com: infpr202608 125e.pdf",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202608-125e.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-08-05T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:22:29.509633+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 146,
+      "title": "www.infineon.com: 2025 annual report v01 00 en.pdf",
+      "url": "https://www.infineon.com/row/public/documents/corporate/investors/annual-reports/2025/2025-annual-report-v01-00-en.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:16:54.169684+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 147,
+      "title": "www.luminus.be: public disclosure",
+      "url": "https://www.luminus.be/nl/pro/elektrisch-rijden/laadpalen-en-kabels/",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:46:34.741042+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 148,
+      "title": "www.sec.gov: asml 20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026011378/asml-20251231.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-02-25T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:15:17.957975+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "937966",
+        "edgar_accession": "0001628280-26-011378"
+      }
+    },
+    {
+      "number": 149,
+      "title": "www.sec.gov: nxpi 20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-02-19T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:11:05.851384+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "1413447",
+        "edgar_accession": "0001413447-26-000008"
+      }
+    },
+    {
+      "number": 150,
+      "title": "www.sec.gov: nxpi 20260927.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-10-27T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:11:06.201098+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "1413447",
+        "edgar_accession": "0001413447-26-000059"
+      }
+    },
+    {
+      "number": 151,
+      "title": "www.sec.gov: stm 20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-02-26T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:11:07.067078+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "932787",
+        "edgar_accession": "0000932787-26-000009"
+      }
+    },
+    {
+      "number": 152,
+      "title": "www.sec.gov: stm 6k q3x2026.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000094/stm-6k_q3x2026.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-11-04T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:12:05.609245+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "932787",
+        "edgar_accession": "0000932787-26-000094"
+      }
+    },
+    {
+      "number": 153,
+      "title": "www.sec.gov: pressreleasefinancialresul.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+      "source_type": "regulatory_filing",
+      "retained_published_at": "2026-10-14T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:12:45.461183+00:00",
+      "corroboration": null,
+      "identifiers": {
+        "sec_cik": "937966",
+        "edgar_accession": "0001628280-26-065813"
+      }
+    },
+    {
+      "number": 154,
+      "title": "www.senato.it: articolo 99",
+      "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-iii/sezione-iii/articolo-99",
+      "source_type": "authority_publication",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:48:04.482559+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 155,
+      "title": "www.siemens-energy.com: supervisory board.html",
+      "url": "https://www.siemens-energy.com/global/en/home/company/supervisory-board.html",
+      "source_type": "issuer_governance",
+      "retained_published_at": null,
+      "captured_at": "2026-11-05T23:17:23.380883+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 156,
+      "title": "www.siemens-energy.com: pekka lundmark succeeds matthias rebellius on siemens energy sup.html",
+      "url": "https://www.siemens-energy.com/global/en/home/press-releases/pekka-lundmark-succeeds-matthias-rebellius-on-siemens-energy-sup.html",
+      "source_type": "issuer_announcement",
+      "retained_published_at": "2026-09-24T23:59:59.999999+00:00",
+      "captured_at": "2026-11-06T01:27:54.080974+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 157,
+      "title": "www.siemensgamesa.com: meadow offshore wind manufacturing project.html",
+      "url": "https://www.siemensgamesa.com/global/en/home/products-and-services/offshore/meadow-offshore-wind-manufacturing-project.html",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:56:57.269974+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 158,
+      "title": "www.siemensgamesa.com: pivot project.html",
+      "url": "https://www.siemensgamesa.com/global/en/home/products-and-services/offshore/pivot-project.html",
+      "source_type": "company_or_project_page",
+      "retained_published_at": null,
+      "captured_at": "2026-11-06T03:42:51.007584+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 159,
+      "title": "www.veolia.com: Finance Veolia URD 2025 en.pdf",
+      "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/03/Finance_Veolia_URD_2025_en.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-03-26T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:12:25.008630+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 160,
+      "title": "www.veolia.com: Finance Veolia operating financial review Q3 2026.pdf",
+      "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/11/Finance_Veolia_operating_financial_review_Q3_2026.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-11-05T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:12:24.934076+00:00",
+      "corroboration": null
+    },
+    {
+      "number": 161,
+      "title": "www.vestas.com: Vestas Annual Report 2025.pdf",
+      "url": "https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2025/fy-2025/Vestas%20Annual%20Report%202025.pdf",
+      "source_type": "issuer_financial_disclosure",
+      "retained_published_at": "2026-02-05T23:59:59.999999+00:00",
+      "captured_at": "2026-11-05T23:15:12.873128+00:00",
+      "corroboration": null
+    }
+  ]
+}

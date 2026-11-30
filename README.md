@@ -91,3 +91,9 @@ Start with the [USMaterials sample walkthrough](history/usmaterials/2026-Q4/REPO
 research and preview it offline. See the [engine guide](docs/ENGINE.md) for
 installation, the fictional example and using a separate author-supplied paper
 edition.
+
+Two unsigned source indexes accompany the signed samples. The
+[USCHIPS index](docs/USCHIPS-SOURCES-20261130.json) maps company claims to
+filings and document sections. The [EU clean-air index](docs/EU-CLEAN-AIR-SOURCES-20261130.json)
+records the evidence for publication dates separately from the dates on which
+the researchers observed the sources.

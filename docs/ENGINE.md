@@ -175,6 +175,19 @@ limits. One share must fit in an order, so a plan can buy shares priced up to
 about USD 50,000; the preview refuses a plan that needs a dearer share and names
 that stock.
 
+Preview exits with code 2 if every eligible positive buy target rounds down to
+zero whole shares and the plan would leave the account entirely in cash. This
+also applies when the plan would sell all existing positions. The message gives the target
+count and effective allocation. Compare each target's weight times that allocation
+with the ask price including the buy collar. A higher `--allocation` can affect
+the result only up to the account's equity. If some targets can buy whole shares,
+the preview proceeds and the rounding residual stays in cash.
+
+The [USMaterials walkthrough](../history/usmaterials/2026-Q4/REPORT.md#read-and-preview-without-credentials)
+sets an explicit USD 10,000 allocation for its USD 10,000 fixture. Since engine
+0.3.3 the CLI default also uses all USD 10,000 in the sizing calculation for
+that fixture. Earlier CLI versions defaulted to USD 1,000.
+
 ## Scope and limits
 
 - USD US-equity paper accounts, regular market sessions, whole-share DAY limit

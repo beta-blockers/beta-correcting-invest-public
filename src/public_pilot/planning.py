@@ -129,6 +129,15 @@ def build_plan(payload, snapshot, limits, instant, *, offline=False, activation=
                            "time_in_force": "day", "limit_price": str(price), "extended_hours": False})
             remaining -= qty
             require(len(orders) <= 100, "Plan exceeds 100 child orders")
+    if not any(desired.values()):
+        positive_targets = sum(
+            decimal(weight) > 0 for symbol, weight in payload["targets"].items()
+            if symbol in active and (activation is None or activation["sides"][symbol] == "buy")
+        )
+        require(positive_targets == 0,
+                f"All eligible positive target weights ({positive_targets}) round to zero whole shares "
+                f"at an effective allocation of USD {allocation}. Check --allocation, account equity "
+                "and the per-share limit prices.")
     orders.sort(key=lambda o: (o["side"] != "sell", o["symbol"]))
     turnover = sum(decimal(o["qty"]) * decimal(o["limit_price"]) for o in orders)
     require(turnover <= decimal(limits.max_turnover_usd), "Plan exceeds the turnover limit")
